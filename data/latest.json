@@ -1,9 +1,15 @@
 {
-  "observed_at": "2026-12-05T16:24:50+09:00",
-  "available_count": 0,
-  "preparing_count": 7,
+  "observed_at": "2026-12-05T17:56:25+09:00",
+  "available_count": 5,
+  "preparing_count": 4,
   "total_rooms": 50,
-  "available_rooms": [],
+  "available_rooms": [
+    "211",
+    "301",
+    "315",
+    "403",
+    "613"
+  ],
   "rooms": [
     {
       "room": "101",
@@ -38,7 +44,7 @@
     {
       "room": "211",
       "type": "C",
-      "status": "not_available"
+      "status": "available"
     },
     {
       "room": "212",
@@ -73,7 +79,7 @@
     {
       "room": "301",
       "type": "F",
-      "status": "not_available"
+      "status": "available"
     },
     {
       "room": "302",
@@ -108,7 +114,7 @@
     {
       "room": "315",
       "type": "D",
-      "status": "not_available"
+      "status": "available"
     },
     {
       "room": "316",
@@ -138,7 +144,7 @@
     {
       "room": "403",
       "type": "G",
-      "status": "not_available"
+      "status": "available"
     },
     {
       "room": "405",
@@ -248,7 +254,7 @@
     {
       "room": "613",
       "type": "E",
-      "status": "not_available"
+      "status": "available"
     },
     {
       "room": "615",
