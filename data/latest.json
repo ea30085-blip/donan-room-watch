@@ -1,9 +1,11 @@
 {
-  "observed_at": "2026-12-29T04:56:56+09:00",
-  "available_count": 0,
-  "preparing_count": 0,
+  "observed_at": "2026-12-29T09:08:28+09:00",
+  "available_count": 1,
+  "preparing_count": 4,
   "total_rooms": 50,
-  "available_rooms": [],
+  "available_rooms": [
+    "416"
+  ],
   "rooms": [
     {
       "room": "101",
@@ -168,7 +170,7 @@
     {
       "room": "416",
       "type": "E",
-      "status": "not_available"
+      "status": "available"
     },
     {
       "room": "417",
