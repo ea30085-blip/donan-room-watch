@@ -1,9 +1,12 @@
 {
-  "observed_at": "2026-12-29T17:05:44+09:00",
-  "available_count": 0,
-  "preparing_count": 4,
+  "observed_at": "2026-12-30T01:28:07+09:00",
+  "available_count": 2,
+  "preparing_count": 0,
   "total_rooms": 50,
-  "available_rooms": [],
+  "available_rooms": [
+    "215",
+    "511"
+  ],
   "rooms": [
     {
       "room": "101",
@@ -53,7 +56,7 @@
     {
       "room": "215",
       "type": "D",
-      "status": "not_available"
+      "status": "available"
     },
     {
       "room": "216",
@@ -203,7 +206,7 @@
     {
       "room": "511",
       "type": "C",
-      "status": "not_available"
+      "status": "available"
     },
     {
       "room": "512",
